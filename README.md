@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌦️ Meteo Radar
 
 Python CLI app and REST API that shows the current weather for a city and generates
@@ -91,3 +92,7 @@ Meteo-radar/
 └── output/               # generated charts (created automatically)
     └── temperature.png
 ```
+=======
+# Meteo-radar
+Python Script for weather estimation by Italian region
+>>>>>>> 8c059ceecdc3d7889bd7c68408a31a6997de9ae6
